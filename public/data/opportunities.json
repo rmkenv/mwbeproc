@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-27T21:46:10.990068Z",
+  "generated_at": "2026-12-01T03:27:15.392809Z",
   "search_terms": [
     "immigration legal services",
     "immigration",
@@ -21,10 +21,10 @@
   "sources": [
     {
       "source": "City Record Online",
-      "ok": true,
-      "found": 81,
+      "ok": false,
+      "found": 21,
       "queries": 15,
-      "error": "",
+      "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://data.cityofnewyork.us/resource/dg92-zbpx.json?%24select=request_id%2Cstart_date%2Cend_date%2Cagency_name%2Ctype_of_notice_description%2Ccategory_description%2Cshort_title%2Cselection_method_description%2Csection_name%2Cpin%2Cdue_date%",
       "note": ""
     },
     {
@@ -112,8 +112,7 @@
       "source_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261023009",
       "matched_terms": [
         "immigrant",
-        "immigration",
-        "language access"
+        "immigration"
       ],
       "fit_score": 9,
       "keyword_matches": [
@@ -125,7 +124,7 @@
       "certifications_required": [],
       "is_new": false,
       "scorer_version": 2,
-      "fetched_at": "2026-11-27T21:46:10.949016Z"
+      "fetched_at": "2026-12-01T03:27:15.384695Z"
     },
     {
       "id": "CRPDF-66fa8fd9e816",
