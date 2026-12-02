@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T03:27:15.392809Z",
+  "generated_at": "2026-12-02T11:29:58.211866Z",
   "search_terms": [
     "immigration legal services",
     "immigration",
@@ -22,7 +22,7 @@
     {
       "source": "City Record Online",
       "ok": false,
-      "found": 21,
+      "found": 79,
       "queries": 15,
       "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://data.cityofnewyork.us/resource/dg92-zbpx.json?%24select=request_id%2Cstart_date%2Cend_date%2Cagency_name%2Ctype_of_notice_description%2Ccategory_description%2Cshort_title%2Cselection_method_description%2Csection_name%2Cpin%2Cdue_date%",
       "note": ""
@@ -37,10 +37,10 @@
     }
   ],
   "counts": {
-    "total": 41,
-    "new_this_run": 0,
+    "total": 42,
+    "new_this_run": 1,
     "solicitations": 8,
-    "intents": 0,
+    "intents": 1,
     "awards": 33,
     "mwbe": 6
   },
@@ -112,7 +112,8 @@
       "source_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261023009",
       "matched_terms": [
         "immigrant",
-        "immigration"
+        "immigration",
+        "language access"
       ],
       "fit_score": 9,
       "keyword_matches": [
@@ -124,7 +125,7 @@
       "certifications_required": [],
       "is_new": false,
       "scorer_version": 2,
-      "fetched_at": "2026-12-01T03:27:15.384695Z"
+      "fetched_at": "2026-12-02T11:29:58.016273Z"
     },
     {
       "id": "CRPDF-66fa8fd9e816",
@@ -1094,6 +1095,43 @@
       "is_new": false,
       "scorer_version": 2,
       "fetched_at": "2026-08-07T14:07:38.403668Z"
+    },
+    {
+      "id": "CROL-a6a09517fc97",
+      "request_id": "20261120001",
+      "title": "Legal Services",
+      "agency": "Veterans' Services",
+      "section": "Procurement",
+      "category": "Services (other than human services)",
+      "notice_type": "Intent to Award",
+      "record_type": "INTENT",
+      "selection_method": "Negotiated Acquisition",
+      "mwbe_vehicle": false,
+      "pin": "",
+      "amount": 0.0,
+      "vendor": "",
+      "due_date": "2026-12-08",
+      "issue_date": "2026-11-30",
+      "contact_name": "Jon Ortiz",
+      "contact_email": "jonortiz@veterans.nyc.gov",
+      "contact_phone": "(646) 584-1606",
+      "address": "1 Centre Street, 17th Floor, New York, NY 10007-1602",
+      "source": "City Record Online",
+      "source_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261120001",
+      "matched_terms": [
+        "legal services"
+      ],
+      "fit_score": 6,
+      "keyword_matches": [
+        "legal services"
+      ],
+      "action": "MONITOR",
+      "is_open": true,
+      "summary": "Intent to Award from Veterans' Services via Negotiated Acquisition. Matched on: legal services. Open the notice for full scope and eligibility.",
+      "certifications_required": [],
+      "is_new": true,
+      "scorer_version": 2,
+      "fetched_at": "2026-12-02T11:29:58.182466Z"
     },
     {
       "id": "CROL-d0ae55be7e80",
