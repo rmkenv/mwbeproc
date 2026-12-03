@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T11:29:58.211866Z",
+  "generated_at": "2026-12-03T15:28:45.757980Z",
   "search_terms": [
     "immigration legal services",
     "immigration",
@@ -21,10 +21,10 @@
   "sources": [
     {
       "source": "City Record Online",
-      "ok": false,
-      "found": 79,
+      "ok": true,
+      "found": 83,
       "queries": 15,
-      "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://data.cityofnewyork.us/resource/dg92-zbpx.json?%24select=request_id%2Cstart_date%2Cend_date%2Cagency_name%2Ctype_of_notice_description%2Ccategory_description%2Cshort_title%2Cselection_method_description%2Csection_name%2Cpin%2Cdue_date%",
+      "error": "",
       "note": ""
     },
     {
@@ -38,7 +38,7 @@
   ],
   "counts": {
     "total": 42,
-    "new_this_run": 1,
+    "new_this_run": 0,
     "solicitations": 8,
     "intents": 1,
     "awards": 33,
@@ -121,11 +121,14 @@
       ],
       "action": "PURSUE",
       "is_open": true,
-      "summary": "Solicitation from NYC Health + Hospitals via Request for Proposals. Matched on: immigration. Open the notice for full scope and eligibility.",
-      "certifications_required": [],
+      "summary": "NYC Health + Hospitals is issuing an RFP to award community grant funds to nonprofit organizations to conduct enrollment and outreach for the NYC Care health care access program. The work will target New York City residents who lack affordable health insurance, regardless of immigration status, to connect them with primary, specialty, and behavioral health services.",
+      "certifications_required": [
+        "NYC resident",
+        "nonprofit organization"
+      ],
       "is_new": false,
       "scorer_version": 2,
-      "fetched_at": "2026-12-02T11:29:58.016273Z"
+      "fetched_at": "2026-12-03T15:28:44.691752Z"
     },
     {
       "id": "CRPDF-66fa8fd9e816",
@@ -1127,11 +1130,11 @@
       ],
       "action": "MONITOR",
       "is_open": true,
-      "summary": "Intent to Award from Veterans' Services via Negotiated Acquisition. Matched on: legal services. Open the notice for full scope and eligibility.",
+      "summary": "The Department of Veteran Services will award two contracts, each valued at $272,500, to provide free legal services to veterans seeking upgrades of their discharge status. The contracts will be procured through a negotiated acquisition.",
       "certifications_required": [],
-      "is_new": true,
+      "is_new": false,
       "scorer_version": 2,
-      "fetched_at": "2026-12-02T11:29:58.182466Z"
+      "fetched_at": "2026-12-03T15:28:45.736971Z"
     },
     {
       "id": "CROL-d0ae55be7e80",
