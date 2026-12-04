@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T15:28:45.757980Z",
+  "generated_at": "2026-12-04T21:18:19.515668Z",
   "search_terms": [
     "immigration legal services",
     "immigration",
@@ -21,10 +21,10 @@
   "sources": [
     {
       "source": "City Record Online",
-      "ok": true,
-      "found": 83,
+      "ok": false,
+      "found": 81,
       "queries": 15,
-      "error": "",
+      "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://data.cityofnewyork.us/resource/dg92-zbpx.json?%24select=request_id%2Cstart_date%2Cend_date%2Cagency_name%2Ctype_of_notice_description%2Ccategory_description%2Cshort_title%2Cselection_method_description%2Csection_name%2Cpin%2Cdue_date%",
       "note": ""
     },
     {
@@ -121,14 +121,13 @@
       ],
       "action": "PURSUE",
       "is_open": true,
-      "summary": "NYC Health + Hospitals is issuing an RFP to award community grant funds to nonprofit organizations to conduct enrollment and outreach for the NYC Care health care access program. The work will target New York City residents who lack affordable health insurance, regardless of immigration status, to connect them with primary, specialty, and behavioral health services.",
+      "summary": "NYC Health + Hospitals is issuing an RFP for a community grant program that will fund nonprofit organizations to conduct enrollment and outreach activities for the NYC Care health access program. The work targets New York City residents, regardless of immigration status, who lack health insurance or cannot afford it, and aims to connect them to primary, preventive, and specialty care services. The award will be administered as a grant under the NYC Care program\u2019s community outreach initiative.",
       "certifications_required": [
-        "NYC resident",
-        "nonprofit organization"
+        "NYC residents (any immigration status) who are ineligible for health insurance or cannot afford insurance"
       ],
       "is_new": false,
       "scorer_version": 2,
-      "fetched_at": "2026-12-03T15:28:44.691752Z"
+      "fetched_at": "2026-12-04T21:18:18.240087Z"
     },
     {
       "id": "CRPDF-66fa8fd9e816",
@@ -1130,11 +1129,11 @@
       ],
       "action": "MONITOR",
       "is_open": true,
-      "summary": "The Department of Veteran Services will award two contracts, each valued at $272,500, to provide free legal services to veterans seeking upgrades of their discharge status. The contracts will be procured through a negotiated acquisition.",
+      "summary": "The Department of Veteran Services intends to award two contracts, each valued at $272,500, to provide free legal services to veterans for the purpose of upgrading their discharge status. The contracts will be awarded through a negotiated acquisition process to the selected firms. No expressions of interest were received prior to direct solicitation of four vendors, resulting in the selection of two providers.",
       "certifications_required": [],
       "is_new": false,
       "scorer_version": 2,
-      "fetched_at": "2026-12-03T15:28:45.736971Z"
+      "fetched_at": "2026-12-04T21:18:19.493774Z"
     },
     {
       "id": "CROL-d0ae55be7e80",
