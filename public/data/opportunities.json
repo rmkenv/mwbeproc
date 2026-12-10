@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T23:52:38.765976Z",
+  "generated_at": "2026-12-10T03:51:43.698303Z",
   "search_terms": [
     "immigration legal services",
     "immigration",
@@ -21,10 +21,10 @@
   "sources": [
     {
       "source": "City Record Online",
-      "ok": false,
-      "found": 66,
+      "ok": true,
+      "found": 68,
       "queries": 15,
-      "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://data.cityofnewyork.us/resource/dg92-zbpx.json?%24select=request_id%2Cstart_date%2Cend_date%2Cagency_name%2Ctype_of_notice_description%2Ccategory_description%2Cshort_title%2Cselection_method_description%2Csection_name%2Cpin%2Cdue_date%",
+      "error": "",
       "note": ""
     },
     {
@@ -37,10 +37,10 @@
     }
   ],
   "counts": {
-    "total": 42,
+    "total": 41,
     "new_this_run": 0,
     "solicitations": 8,
-    "intents": 1,
+    "intents": 0,
     "awards": 33,
     "mwbe": 6
   },
@@ -121,11 +121,11 @@
       ],
       "action": "PURSUE",
       "is_open": true,
-      "summary": "NYC Health + Hospitals is issuing an RFP for a community grant program that will fund nonprofit organizations to conduct outreach and enrollment activities for NYC Care, a health care access service for New York City residents who lack affordable insurance. The work involves promoting enrollment and connecting eligible residents to primary, specialty, and behavioral health services through the NYC Care network.",
+      "summary": "NYC Health + Hospitals is seeking proposals from nonprofit organizations to provide enrollment and outreach activities for the NYC Care health\u2011care access program, which serves uninsured or unaffordable\u2011insurance New York City residents regardless of immigration status. The work will be funded through the NYC Care community grant program under a competitive Request for Proposals (RFP).",
       "certifications_required": [],
       "is_new": false,
       "scorer_version": 2,
-      "fetched_at": "2026-12-08T23:52:37.961955Z"
+      "fetched_at": "2026-12-10T03:51:43.672997Z"
     },
     {
       "id": "CRPDF-66fa8fd9e816",
@@ -1095,43 +1095,6 @@
       "is_new": false,
       "scorer_version": 2,
       "fetched_at": "2026-08-07T14:07:38.403668Z"
-    },
-    {
-      "id": "CROL-a6a09517fc97",
-      "request_id": "20261120001",
-      "title": "Legal Services",
-      "agency": "Veterans' Services",
-      "section": "Procurement",
-      "category": "Services (other than human services)",
-      "notice_type": "Intent to Award",
-      "record_type": "INTENT",
-      "selection_method": "Negotiated Acquisition",
-      "mwbe_vehicle": false,
-      "pin": "",
-      "amount": 0.0,
-      "vendor": "",
-      "due_date": "2026-12-08",
-      "issue_date": "2026-11-30",
-      "contact_name": "Jon Ortiz",
-      "contact_email": "jonortiz@veterans.nyc.gov",
-      "contact_phone": "(646) 584-1606",
-      "address": "1 Centre Street, 17th Floor, New York, NY 10007-1602",
-      "source": "City Record Online",
-      "source_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261120001",
-      "matched_terms": [
-        "legal services"
-      ],
-      "fit_score": 6,
-      "keyword_matches": [
-        "legal services"
-      ],
-      "action": "MONITOR",
-      "is_open": true,
-      "summary": "The Department of Veteran Services will award two contracts, each valued at $272,500, to provide free legal services to veterans aiming to upgrade their discharge status. The work will be performed under a negotiated acquisition vehicle.",
-      "certifications_required": [],
-      "is_new": false,
-      "scorer_version": 2,
-      "fetched_at": "2026-12-08T23:52:38.750461Z"
     },
     {
       "id": "CROL-d0ae55be7e80",
