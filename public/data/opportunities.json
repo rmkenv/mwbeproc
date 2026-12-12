@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T06:19:27.430294Z",
+  "generated_at": "2026-12-12T06:17:25.184609Z",
   "search_terms": [
     "immigration legal services",
     "immigration",
@@ -21,10 +21,10 @@
   "sources": [
     {
       "source": "City Record Online",
-      "ok": false,
-      "found": 1,
+      "ok": true,
+      "found": 67,
       "queries": 15,
-      "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://data.cityofnewyork.us/resource/dg92-zbpx.json?%24select=request_id%2Cstart_date%2Cend_date%2Cagency_name%2Ctype_of_notice_description%2Ccategory_description%2Cshort_title%2Cselection_method_description%2Csection_name%2Cpin%2Cdue_date%",
+      "error": "",
       "note": ""
     },
     {
@@ -111,7 +111,9 @@
       "source": "City Record Online",
       "source_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261023009",
       "matched_terms": [
-        "immigrant"
+        "immigrant",
+        "immigration",
+        "language access"
       ],
       "fit_score": 9,
       "keyword_matches": [
@@ -119,11 +121,11 @@
       ],
       "action": "PURSUE",
       "is_open": true,
-      "summary": "NYC Health + Hospitals is seeking proposals to provide enrollment and outreach services for the NYC Care program, targeting New York City residents who are uninsured or cannot afford insurance, regardless of immigration status. The work will be funded through the NYC Care community grant program and awarded via a Request for Proposals.",
+      "summary": "The agency is seeking proposals from nonprofit organizations to conduct enrollment and outreach activities that promote the NYC Care health\u2011access program to New York City residents who are uninsured or under\u2011insured, irrespective of immigration status. The work will be funded through the NYC Care community grant program under a Request for Proposals solicitation.",
       "certifications_required": [],
       "is_new": false,
       "scorer_version": 2,
-      "fetched_at": "2026-12-11T06:19:27.429603Z"
+      "fetched_at": "2026-12-12T06:17:25.159974Z"
     },
     {
       "id": "CRPDF-66fa8fd9e816",
