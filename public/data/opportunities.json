@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T06:15:24.299509Z",
+  "generated_at": "2026-12-16T21:28:45.205767Z",
   "search_terms": [
     "immigration legal services",
     "immigration",
@@ -22,7 +22,7 @@
     {
       "source": "City Record Online",
       "ok": true,
-      "found": 66,
+      "found": 71,
       "queries": 15,
       "error": "",
       "note": ""
@@ -121,11 +121,11 @@
       ],
       "action": "PURSUE",
       "is_open": true,
-      "summary": "NYC Health + Hospitals is seeking proposals from nonprofit organizations to provide enrollment and outreach activities for the NYC Care health\u2011care access program, targeting New York City residents who lack or cannot afford insurance. The work will be funded through a community grant program awarded via a Request for Proposals.",
+      "summary": "NYC Health + Hospitals is issuing a Request for Proposals to fund a community grant program that will enable nonprofit organizations to conduct enrollment and outreach for the NYC Care health\u2011care access program. The work targets New York City residents who are uninsured or cannot afford insurance, regardless of immigration status.",
       "certifications_required": [],
       "is_new": false,
       "scorer_version": 2,
-      "fetched_at": "2026-12-16T06:15:24.267030Z"
+      "fetched_at": "2026-12-16T21:28:45.178310Z"
     },
     {
       "id": "CRPDF-66fa8fd9e816",
