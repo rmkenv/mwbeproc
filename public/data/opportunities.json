@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T19:09:04.554172Z",
+  "generated_at": "2026-12-28T23:08:16.756400Z",
   "search_terms": [
     "immigration legal services",
     "immigration",
@@ -22,7 +22,7 @@
     {
       "source": "City Record Online",
       "ok": true,
-      "found": 78,
+      "found": 80,
       "queries": 15,
       "error": "",
       "note": ""
@@ -30,16 +30,16 @@
     {
       "source": "City Record (today's PDF)",
       "ok": true,
-      "found": 0,
+      "found": 1,
       "queries": 1,
       "error": "",
-      "note": "No keyword matches in today's edition (normal on most days)."
+      "note": ""
     }
   ],
   "counts": {
-    "total": 41,
-    "new_this_run": 0,
-    "solicitations": 8,
+    "total": 42,
+    "new_this_run": 1,
+    "solicitations": 9,
     "intents": 0,
     "awards": 33,
     "mwbe": 6
@@ -87,6 +87,45 @@
       "is_new": false,
       "scorer_version": 2,
       "fetched_at": "2026-08-07T14:07:49.525062Z"
+    },
+    {
+      "id": "CROL-e4b6614499a8",
+      "request_id": "20261218003",
+      "title": "We Speak NYC (WSNYC) RFI",
+      "agency": "Dept. of Social Svcs/Human Resources Administration",
+      "section": "Procurement",
+      "category": "Services (other than human services)",
+      "notice_type": "Solicitation",
+      "record_type": "SOLICITATION",
+      "selection_method": "Request for Information",
+      "mwbe_vehicle": false,
+      "pin": "06927Y0485",
+      "amount": 0.0,
+      "vendor": "",
+      "due_date": "2027-01-15",
+      "issue_date": "2026-12-28",
+      "contact_name": "Valentina Michelotti",
+      "contact_email": "rfi_moia@moia.nyc.gov",
+      "contact_phone": "(929) 221-0000",
+      "address": "150 Greenwich Street, New York, NY 10007",
+      "source": "City Record Online",
+      "source_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261218003",
+      "matched_terms": [
+        "immigrant",
+        "immigration",
+        "language access"
+      ],
+      "fit_score": 9,
+      "keyword_matches": [
+        "immigrant"
+      ],
+      "action": "PURSUE",
+      "is_open": true,
+      "summary": "The NYC Department of Social Services, through the Mayor\u2019s Office of Immigrant Affairs, has issued a Request for Information to qualified not\u2011for\u2011profit providers to explore enhancements to the We Speak NYC program\u2019s English\u2011as\u2011a\u2011Second\u2011Language (ESOL) services, including introductory, differentiated, or holdover class options for lower\u2011proficiency learners. The feedback will shape a forthcoming solicitation for a contract covering ESOL programming from July\u202f1\u202f2027 through June\u202f30\u202f2030.",
+      "certifications_required": [],
+      "is_new": true,
+      "scorer_version": 2,
+      "fetched_at": "2026-12-28T23:08:16.730943Z"
     },
     {
       "id": "CROL-9b587fdc106c",
