@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T23:08:16.756400Z",
+  "generated_at": "2026-12-29T20:34:39.826593Z",
   "search_terms": [
     "immigration legal services",
     "immigration",
@@ -30,15 +30,15 @@
     {
       "source": "City Record (today's PDF)",
       "ok": true,
-      "found": 1,
+      "found": 0,
       "queries": 1,
       "error": "",
-      "note": ""
+      "note": "No keyword matches in today's edition (normal on most days)."
     }
   ],
   "counts": {
     "total": 42,
-    "new_this_run": 1,
+    "new_this_run": 0,
     "solicitations": 9,
     "intents": 0,
     "awards": 33,
@@ -121,11 +121,11 @@
       ],
       "action": "PURSUE",
       "is_open": true,
-      "summary": "The NYC Department of Social Services, through the Mayor\u2019s Office of Immigrant Affairs, has issued a Request for Information to qualified not\u2011for\u2011profit providers to explore enhancements to the We Speak NYC program\u2019s English\u2011as\u2011a\u2011Second\u2011Language (ESOL) services, including introductory, differentiated, or holdover class options for lower\u2011proficiency learners. The feedback will shape a forthcoming solicitation for a contract covering ESOL programming from July\u202f1\u202f2027 through June\u202f30\u202f2030.",
+      "summary": "The Mayor\u2019s Office of Immigrant Affairs, through the We Speak NYC program, is issuing a Request for Information to qualified not\u2011for\u2011profit providers about expanding English as a Second/Other Language (ESOL) services for adult learners in New York City, including introductory, differentiated, or wait\u2011list\u2011cover options. The feedback will shape a future Request for Proposals anticipated to run from July\u202f1\u202f2027 to June\u202f30\u202f2030.",
       "certifications_required": [],
-      "is_new": true,
+      "is_new": false,
       "scorer_version": 2,
-      "fetched_at": "2026-12-28T23:08:16.730943Z"
+      "fetched_at": "2026-12-29T20:34:39.783116Z"
     },
     {
       "id": "CROL-9b587fdc106c",
